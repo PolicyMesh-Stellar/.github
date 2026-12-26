@@ -42,10 +42,21 @@ flowchart LR
 
 ---
 
+## Live Stellar Testnet Contracts
+
+| Contract | Contract ID | Explorer |
+| :--- | :--- | :--- |
+| **`policy-registry`** | `CA46AUUJQV6XX3X5NPSGXB5W6ZXKAYCLGGQJWCQHXAIB6UMH4KKIRKRP` | [Stellar Expert](https://stellar.expert/explorer/testnet/contract/CA46AUUJQV6XX3X5NPSGXB5W6ZXKAYCLGGQJWCQHXAIB6UMH4KKIRKRP) |
+| **`duress-policy`** | `CDERPYJNBZIAGJ6SIKMGHNR74OBNKUN4CUQTSS5UJN74LSFRPJWY4DAW` | [Stellar Expert](https://stellar.expert/explorer/testnet/contract/CDERPYJNBZIAGJ6SIKMGHNR74OBNKUN4CUQTSS5UJN74LSFRPJWY4DAW) |
+| **`agent-spend-cap`** | `CAP54CZFFZRZU62JGECQQY5EKEYFQLZV23L4QZU2ESM432ZOTLQ5XHYA` | [Stellar Expert](https://stellar.expert/explorer/testnet/contract/CAP54CZFFZRZU62JGECQQY5EKEYFQLZV23L4QZU2ESM432ZOTLQ5XHYA) |
+
+---
+
 ## Contributing & Community
 
 We welcome open-source contributors, security researchers, and **Stellar Drips Wave** participants!
 
+- Read the [PolicyMesh Documentation](https://github.com/PolicyMesh-Stellar/policymesh-contracts/blob/main/docs/SUMMARY.md)
 - Read our [Contributing Guidelines](https://github.com/PolicyMesh-Stellar/.github/blob/main/CONTRIBUTING.md)
 - Review our [Code of Conduct](https://github.com/PolicyMesh-Stellar/.github/blob/main/CODE_OF_CONDUCT.md)
 - Report vulnerabilities privately via [SECURITY.md](https://github.com/PolicyMesh-Stellar/.github/blob/main/SECURITY.md)
