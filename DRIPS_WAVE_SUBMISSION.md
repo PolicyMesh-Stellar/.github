@@ -23,7 +23,7 @@ PolicyMesh is split cleanly into three interconnected repositories by runtime bo
   - `duress-policy`: https://stellar.expert/explorer/testnet/contract/CDERPYJNBZIAGJ6SIKMGHNR74OBNKUN4CUQTSS5UJN74LSFRPJWY4DAW
   - `agent-spend-cap`: https://stellar.expert/explorer/testnet/contract/CAP54CZFFZRZU62JGECQQY5EKEYFQLZV23L4QZU2ESM432ZOTLQ5XHYA
 - **Live Studio URL (Action Required):** Deploy `policymesh-studio` to Vercel with the `.env.local.example` Testnet Contract IDs and paste the URL here.
-- **Live Watchtower URL (Action Required):** Deploy `policymesh-sdk` (`npm run watchtower`) to Render and set `NEXT_PUBLIC_WATCHTOWER_URL` in Vercel.
+- **Live Watchtower URL (Render):** https://policymesh-watchtower.onrender.com/api/health (`POST /api/watchtower/dispatch` gated by `0.05 XLM` MPP 402 Charge Mode)
 - **Demo Video (Action Required):** Record a 60–90s walkthrough showing Ed25519 Sandbox connect -> Policy Composer -> Coercion & Overspend `HostError` rejection -> MPP 402 Watchtower trigger -> Stellar Expert contract verification.
 
 ## 4. Planned Issues Roadmap (15 Scoped Issues Created)
