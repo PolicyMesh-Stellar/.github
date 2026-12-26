@@ -56,7 +56,7 @@ flowchart LR
 
 We welcome open-source contributors, security researchers, and **Stellar Drips Wave** participants!
 
-- Read the [PolicyMesh Documentation](https://github.com/PolicyMesh-Stellar/policymesh-contracts/blob/main/docs/SUMMARY.md)
+- Read the **[PolicyMesh Documentation Site](https://policymesh-stellar.github.io)**
 - Read our [Contributing Guidelines](https://github.com/PolicyMesh-Stellar/.github/blob/main/CONTRIBUTING.md)
 - Review our [Code of Conduct](https://github.com/PolicyMesh-Stellar/.github/blob/main/CODE_OF_CONDUCT.md)
 - Report vulnerabilities privately via [SECURITY.md](https://github.com/PolicyMesh-Stellar/.github/blob/main/SECURITY.md)

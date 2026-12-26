@@ -17,7 +17,7 @@ PolicyMesh is split cleanly into three interconnected repositories by runtime bo
 - **Contracts Repo:** https://github.com/PolicyMesh-Stellar/policymesh-contracts
 - **SDK & Watchtower Repo:** https://github.com/PolicyMesh-Stellar/policymesh-sdk
 - **Studio Repo:** https://github.com/PolicyMesh-Stellar/policymesh-studio
-- **Documentation Site (GitBook-ready):** https://github.com/PolicyMesh-Stellar/policymesh-contracts/blob/main/docs/SUMMARY.md
+- **Documentation Site (GitHub Pages):** https://policymesh-stellar.github.io
 - **On-Chain Stellar Testnet Contracts:**
   - `policy-registry`: https://stellar.expert/explorer/testnet/contract/CA46AUUJQV6XX3X5NPSGXB5W6ZXKAYCLGGQJWCQHXAIB6UMH4KKIRKRP
   - `duress-policy`: https://stellar.expert/explorer/testnet/contract/CDERPYJNBZIAGJ6SIKMGHNR74OBNKUN4CUQTSS5UJN74LSFRPJWY4DAW
