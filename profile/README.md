@@ -1,6 +1,12 @@
-# PolicyMesh
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PolicyMesh-Stellar/.github/main/assets/logo.png" alt="PolicyMesh Logo" width="120" />
+</p>
 
-**Open-source Policy-as-Code & MPP 402 Watchtower infrastructure for OpenZeppelin Soroban Smart Accounts on Stellar.**
+<h1 align="center">PolicyMesh</h1>
+
+<p align="center">
+  <strong>Open-source Policy-as-Code &amp; MPP 402 Watchtower infrastructure for OpenZeppelin Soroban Smart Accounts on Stellar.</strong>
+</p>
 
 [![Contracts CI](https://github.com/PolicyMesh-Stellar/policymesh-contracts/actions/workflows/rust-ci.yml/badge.svg)](https://github.com/PolicyMesh-Stellar/policymesh-contracts/actions/workflows/rust-ci.yml)
 [![SDK CI](https://github.com/PolicyMesh-Stellar/policymesh-sdk/actions/workflows/ts-ci.yml/badge.svg)](https://github.com/PolicyMesh-Stellar/policymesh-sdk/actions/workflows/ts-ci.yml)
